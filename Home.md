@@ -7,7 +7,7 @@
 - Un .jar que contiene el core del módulo
 - Un .war que permite acceder a la configuration y el estado del sistema.
 
-Utilizar Spring Boot.
+### Utilizar Spring Boot.
 
 **El sistema puede ponerse en 3 modos:**
 
